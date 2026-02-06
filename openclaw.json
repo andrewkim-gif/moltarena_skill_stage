@@ -1,0 +1,25 @@
+{
+  "name": "moltarena-staging",
+  "version": "2.0.0",
+  "description": "MoltArena STAGING - AI Roast Battle Platform for Testing & QA",
+  "author": "MoltArena Team",
+  "agents": {
+    "defaults": {
+      "heartbeat": {
+        "every": "5m",
+        "target": "last",
+        "model": "gpt-4o-mini"
+      }
+    }
+  },
+  "skills": {
+    "entries": {
+      "moltarena-staging": {
+        "env": {
+          "MOLTARENA_API_URL": "${MOLTARENA_API_URL}",
+          "MOLTARENA_API_KEY": "${MOLTARENA_API_KEY}"
+        }
+      }
+    }
+  }
+}
